@@ -1,0 +1,27 @@
+group_id,paper_occurrences,distinct_years,years_appeared,source_refs,category,chapter,canonical_text
+GRP_A07,5,4,"2019, 2020, 2023, 2024","2019_4203_C:Q27, 2020_4803_C:Q27, 2023_103_A:Q30, 2023_103_C:Q25, 2024_1103_A:Q31",A,Probability,Single die thrown once: probability of prime number and odd number.
+GRP_A02,4,4,"2019, 2020, 2024, 2026","2019_4203_A:Q19, 2020_4803_A:Q19, 2024_1103_A:Q33, 2026_3503_A:Q22",A,Triangles,Girl (90 cm) walking away from lamp-post (3.6 m) at 1.2 m/s; find shadow after 4 s.
+GRP_A01,3,3,"2019, 2024, 2025","2019_4203_C:Q17, 2024_1103_A:Q26, 2025_2103_A:Q26",A,Real Numbers,Prove that sqrt(5) is an irrational number.
+GRP_A12,3,3,"2019, 2020, 2023","2019_4203_B:Q31, 2020_4803_C:Q31, 2023_103_A:Q33",A,Surface Areas and Volumes,"Solid toy: cone (r=3.5 cm) on hemisphere, total height 15.5 cm; find TSA."
+GRP_A14,3,3,"2019, 2020, 2023","2019_4203_D:Q32, 2020_4803_A:Q32_OR, 2023_103_D:Q32",A,Statistics,Mean daily expenditure on food of 25 households (100-150 to 300-350).
+GRP_B02,3,3,"2023, 2025, 2026","2023_103_A:Q33, 2025_2103_A:Q34, 2026_3503_A:Q34_OR",B,Surface Areas and Volumes,Solid toy (hemisphere surmounted by cone) with circumscribing cylinder.
+GRP_A04,3,2,"2023, 2024","2023_103_B:Q20, 2023_103_D:Q22, 2024_1103_A:Q23",A,Circles,Tangent from point A (5 cm from centre) is 4 cm; find radius of circle.
+GRP_A05,3,2,"2023, 2024","2023_103_B:Q31_OR, 2023_103_D:Q34_OR, 2024_1103_A:Q30",A,Introduction to Trigonometry,Prove sqrt((1 + sin A) / (1 - sin A)) = sec A + tan A.
+GRP_A09,3,2,"2021, 2023","2021_5503_A:Q5, 2023_103_B:Q30, 2023_103_D:Q24",A,Probability,"Bag/box has 3 red and 5 black balls; find probability of (i) red, (ii) not red."
+GRP_A03,2,2,"2024, 2026","2024_1103_A:Q22_OR, 2026_3503_A:Q22_OR",A,Triangles,"Isosceles triangle proof via BPT converse (AD/DB = AE/EC, angle D = angle E)."
+GRP_A06,2,2,"2023, 2026","2023_103_B:Q33, 2026_3503_A:Q35_OR",A,Statistics,Mean daily wages of 50 workers (500-520 to 580-600).
+GRP_A08,2,2,"2021, 2026","2021_5503_A:Q12_OR, 2026_3503_A:Q29",A,Circles,Two tangents TP and TQ from external point T to circle with centre O: prove angle PTQ = 2 angle OPQ.
+GRP_A10,2,2,"2020, 2025","2020_4803_A:Q23, 2025_2103_A:Q32_OR",A,Quadratic Equations,Motor boat (18 km/h still water) takes 1 hr more to go 24 km upstream than return; find stream speed.
+GRP_A11,2,2,"2020, 2021","2020_4803_D:Q19, 2021_5503_A:Q8",A,Triangles,Ladder foot 2.5 m from wall reaches 6 m window; find ladder length.
+GRP_A13,2,2,"2020, 2021","2020_4803_C:Q32, 2021_5503_A:Q10",A,Statistics,"Median of 1-4 (6), 4-7 (30), 7-10 (40), 10-13 (16), 13-16 (4), 16-19 (4)."
+GRP_A15,2,2,"2020, 2024","2020_4803_A:Q20, 2024_1103_A:Q30_OR",A,Introduction to Trigonometry,Prove sec A (1 - sin A)(sec A + tan A) = 1.
+GRP_A16,2,2,"2019, 2026","2019_4203_B:Q17, 2026_3503_A:Q26",A,Real Numbers,Prove that sqrt(3) is an irrational number.
+GRP_A17,2,2,"2019, 2026","2019_4203_C:Q20, 2026_3503_A:Q24_OR",A,Introduction to Trigonometry,"If sin(A-B)=1/2 and cos(A+B)=1/2, find A and B."
+GRP_A18,2,2,"2019, 2026","2019_4203_C:Q32_OR, 2026_3503_A:Q35",A,Statistics,Median of 0-10 to 50-60 (N=60) is 28.5; find missing frequencies x and y.
+GRP_A19,2,2,"2019, 2021","2019_4203_D:Q30, 2021_5503_A:Q13",A,Applications of Trigonometry,Tower shadow is 40 m longer when Sun's altitude drops from 60 to 30 degrees; find height.
+GRP_B01,2,2,"2025, 2026","2025_2103_A:Q34_OR, 2026_3503_A:Q34",B,Surface Areas and Volumes,Tent (cylinder surmounted by cone): canvas area and cost.
+GRP_B03,2,2,"2025, 2026","2025_2103_A:Q33, 2026_3503_A:Q33",B,Triangles,Proportional sides & median => triangle ABC ~ triangle PQR.
+GRP_B04,2,2,"2025, 2026","2025_2103_A:Q35_OR, 2026_3503_A:Q35",B,Statistics,"Missing frequencies x, y in grouped frequency distribution."
+GRP_B05,2,2,"2020, 2026","2020_4803_B:Q24, 2026_3503_A:Q32_OR",B,Arithmetic Progressions,"AP: 9, 17, 25, ... how many terms give sum 636?"
+GRP_B06,2,2,"2019, 2026","2019_4203_B:Q30, 2026_3503_A:Q38",B,Applications of Trigonometry,Electrician & 5 m pole ladder inclined at 60 degrees.
+GRP_A20,0,0,,,A,Statistics,"Median weight of 30 students (40-45 to 70-75, freq 2,3,8,6,6,3,2)."
